@@ -1,0 +1,15 @@
+img{
+  width: auto;
+  height: 25px;
+}
+ .navbar
+ {
+    background: #10ae7969 !important;
+ } 
+
+ .nav-item a
+ {
+    color: #e0e0f0 !important;
+    font-weight: 500;
+    transition: 0.3s;
+ }

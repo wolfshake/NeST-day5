@@ -1,0 +1,196 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* =========================
+   SECTION
+========================= */
+#contact {
+  padding: 60px 20px;
+}
+
+/* TITLE */
+.section-header {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 50px;
+  letter-spacing: 2px;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+.contact-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* =========================
+   FORM (LEFT)
+========================= */
+.form-horizontal {
+  width: 100%;
+  max-width: 450px;
+}
+
+/* INPUTS */
+.form-control,
+textarea {
+  width: 100%;
+  background: #020617;
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #fff;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+/* PLACEHOLDER */
+.form-control::placeholder,
+textarea::placeholder {
+  color: #6b7280;
+}
+
+/* FOCUS EFFECT */
+.form-control:focus,
+textarea:focus {
+  outline: none;
+  border-color: #10b981;
+  box-shadow: 0 0 10px rgba(16,185,129,0.3);
+}
+
+/* BUTTON */
+.send-button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #10b981;
+  color: #022c22;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.send-button:hover {
+  background: #059669;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+.direct-contact-container {
+  max-width: 400px;
+}
+
+/* LIST */
+.contact-list {
+  list-style: none;
+  padding: 0;
+}
+
+.list-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  color: #9ca3af;
+}
+
+/* ICON */
+.list-item i {
+  margin-right: 15px;
+  color: #10b981;
+}
+
+/* TEXT */
+.contact-text {
+  font-size: 14px;
+}
+
+.contact-text a {
+  color: #9ca3af;
+  text-decoration: none;
+}
+
+.contact-text a:hover {
+  color: #10b981;
+}
+
+/* =========================
+   SOCIAL ICONS
+========================= */
+.social-media-list {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+  padding: 0;
+}
+
+.social-media-list li {
+  list-style: none;
+}
+
+.social-media-list a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #111827;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.social-media-list a:hover {
+  background: #10b981;
+  color: #022c22;
+  transform: translateY(-3px);
+}
+
+/* =========================
+   COPYRIGHT
+========================= */
+.copyright {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* =========================
+   DIVIDER
+========================= */
+hr {
+  border: none;
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  margin: 20px 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .contact-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .form-horizontal,
+  .direct-contact-container {
+    width: 100%;
+  }
+}

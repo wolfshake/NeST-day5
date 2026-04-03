@@ -1,0 +1,101 @@
+/* HERO CAROUSEL */
+.hero-carousel {
+ 
+  overflow: hidden;
+ 
+}
+
+/* IMAGE */
+.hero-carousel .carousel-item img {
+  height: 85vh;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* DARK OVERLAY (IMPORTANT FIX) */
+.carousel-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.2),
+    rgba(0,0,0,0.85)
+  );
+  z-index: 1;
+}
+
+/* CUSTOM CAPTION */
+.custom-caption {
+  position: absolute;
+  bottom: 80px;
+  left: 8%;
+  text-align: left;
+  z-index: 2;
+  max-width: 500px;
+}
+
+/* TITLE */
+.custom-caption h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* SUBTEXT */
+.custom-caption p {
+  font-size: 16px;
+  color: #ccc;
+  margin: 10px 0;
+}
+
+
+
+/* CONTROLS (make modern) */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 50%;
+}
+
+/* HOVER EFFECT */
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+  background-color: #10b981;
+}
+
+/* SMOOTH FADE TEXT ANIMATION */
+.carousel-item.active .custom-caption {
+  animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-carousel .carousel-item img {
+    height: 60vh;
+  }
+
+  .custom-caption h2 {
+    font-size: 1.8rem;
+  }
+
+  .custom-caption {
+    bottom: 40px;
+  }
+}

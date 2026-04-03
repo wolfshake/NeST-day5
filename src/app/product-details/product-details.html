@@ -1,0 +1,41 @@
+<div style="max-width: 720px; margin: 0 auto; padding: 1rem;">
+
+  <!-- Hero Banner -->
+  <div class="hero">
+    <img [src]="product.background_image" alt="{{ product.name }}">
+    <div class="hero-overlay"></div>
+    <div class="hero-title">
+      <h1>{{ product.name }}</h1>
+      <div class="badge-row">
+        <span class="badge badge-genre" *ngFor="let g of product.genres">{{ g.name }}</span>
+        <span class="badge badge-platform" *ngFor="let p of product.platforms">{{ p.platform.name }}</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-label">Rating</div>
+      <div class="stat-value gold">{{ product.rating }}</div>
+      <div class="stat-sub">out of 5</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Reviews</div>
+      <div class="stat-value">{{ product.ratings_count }}</div>
+      <div class="stat-sub">total</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Released</div>
+      <div class="stat-value sm">{{ product.released }}</div>
+    </div>
+  </div>
+
+  <!-- Description -->
+  <p class="description">{{ product.description_raw }}</p>
+
+  <!-- Buttons -->
+  <button class="btn-primary">Price: ${{ price }}</button>
+  <button class="btn-secondary">Visit Game Page</button>
+
+</div>
